@@ -1,0 +1,12 @@
+﻿CONTAINER ID   IMAGE                        COMMAND                  CREATED         STATUS                      PORTS                                     NAMES
+2fd24ab37833   mpt-site                     "/docker-entrypoint.тАж"   3 seconds ago   Up 2 seconds                0.0.0.0:8081->80/tcp, [::]:8081->80/tcp   mpt-site
+f0e997e56d10   nginx:alpine                 "/docker-entrypoint.тАж"   6 minutes ago   Up 6 minutes                0.0.0.0:8080->80/tcp, [::]:8080->80/tcp   nginx-example
+c225dba9cd33   django-mylab-web             "/app/entrypoint.sh тАж"   2 weeks ago     Exited (0) 12 hours ago                                               django_app
+712f5f456c70   nginx:1.25                   "/docker-entrypoint.тАж"   2 weeks ago     Exited (0) 12 hours ago                                               nginx
+2814cac33745   postgres:16                  "docker-entrypoint.sтАж"   2 weeks ago     Exited (0) 12 hours ago                                               postgres_db
+d1cbbecc04de   adminer                      "entrypoint.sh dockeтАж"   3 months ago    Exited (0) 12 hours ago                                               time-app-praktika-adminer-1
+730347958dec   mysql                        "docker-entrypoint.sтАж"   3 months ago    Exited (137) 12 hours ago                                             time-app-praktika-mysql-1
+52bb4cb6a985   time-app-praktika-frontend   "docker-entrypoint.sтАж"   3 months ago    Exited (0) 12 hours ago                                               time-app-praktika-frontend-1
+48ad9d3a4f6b   time-app-praktika-api        "docker-entrypoint.sтАж"   3 months ago    Exited (143) 12 hours ago                                             time-app-praktika-api-1
+044a1e26d0bc   site-p4                      "/docker-entrypoint.тАж"   4 months ago    Exited (0) 4 months ago                                               site-first-p4
+a2e3a66ca750   python-p4                    "python test.py"         4 months ago    Exited (0) 4 months ago                                               python-p4-1

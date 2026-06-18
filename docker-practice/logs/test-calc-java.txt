@@ -1,0 +1,4 @@
+﻿Enter the first number: 
+Enter the second number: 
+Enter the operation (+, -, *, /): 
+Result: 15.0

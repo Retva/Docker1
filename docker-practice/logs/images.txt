@@ -1,0 +1,26 @@
+﻿docker : WARNING: This output is designed for human readability. For machine-readable output, please use --format.
+C:\Users\user1\AppData\Local\Temp\ps-script-8958454a-8764-404a-969d-af48d27c60dd.ps1:115 знак:1
++ docker images 2>&1 | Out-File "$logDir\images.txt" -Encoding utf8
++ ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: This o...e use --format.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+IMAGE                               ID             DISK USAGE   CONTENT SIZE   EXTRA
+adminer:latest                      8b5b5195c8c7        170MB         46.5MB   U    
+calc-java:latest                    8070b372a820        511MB          170MB        
+calc-py:latest                      957052a38d32        177MB         43.2MB        
+dart-calc:latest                    901f472e92a9       1.18GB          311MB        
+django-mylab-web:latest             985a5d6948df        810MB          193MB   U    
+docker/welcome-to-docker:latest     c4d56c24da4f       22.2MB         6.03MB        
+game-java:latest                    8709532b5337        511MB          170MB        
+hello-world:latest                  96498ffd522e       25.9kB         9.49kB        
+mpt-site:latest                     5d287b0715b3        101MB         28.5MB   U    
+mysql:latest                        e5dc14f6e01c       1.27GB          283MB   U    
+nginx:1.25                          a484819eb602        276MB         73.9MB   U    
+nginx:alpine                        d565d19ef132        102MB         29.4MB   U    
+postgres:16                         4b7183ac05f8        642MB          166MB   U    
+python-p4:latest                    a177edd0a0fb       72.7MB         17.7MB   U    
+rpsgame-py:latest                   aaf161b3b747        177MB         43.2MB        
+site-p4:latest                      65b0f0740f1d       92.2MB         25.9MB   U    
+time-app-praktika-api:latest        4aa353e1a07d        265MB         64.4MB   U    
+time-app-praktika-frontend:latest   088f8a21200d        338MB           85MB   U    
